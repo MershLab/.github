@@ -61,6 +61,24 @@ Read the long form: [thesis](https://www.mershlab.com/thesis) · [research](http
 | [Saturday engineering blog](https://saturday.mershlab.com/blog) | Measured notes from the product |
 | [Cost calculator](https://saturday.mershlab.com/cost) | What an agent run really costs |
 
+## New to AI agents?
+
+Most people arrive not knowing what an agent is, what a harness means, or whether letting one touch their computer is sane. The product site has a plain-language section for exactly that, written for readers with no technical background:
+
+| Page | The question it answers |
+| --- | --- |
+| [What is an AI agent?](https://saturday.mershlab.com/learn/what-is-an-ai-agent) | The idea, the five steps, three jobs people really hand over |
+| [AI words explained](https://saturday.mershlab.com/learn/ai-words-explained) | 25 terms, one line each, ordered so nothing is undefined |
+| [Agent or chatbot?](https://saturday.mershlab.com/learn/ai-agent-vs-chatbot) | The same job done both ways, and when a chatbot is the better buy |
+| [What is an agent harness?](https://saturday.mershlab.com/learn/what-is-an-agent-harness) | The word nobody defines. If the model is the engine, the harness is the car |
+| [Examples](https://saturday.mershlab.com/learn/ai-agent-examples) | Ten jobs, with the instruction, the output, and how each one fails |
+| [Is it safe?](https://saturday.mershlab.com/learn/is-it-safe) | Four questions for any product, and the red flags |
+| [Will AI take my job?](https://saturday.mershlab.com/learn/will-ai-take-my-job) | Which tasks move, which stay, and why the line is where it is |
+
+Start at <https://saturday.mershlab.com/learn>. Every page there is written at a
+school grade-7 reading level and checked by a script on every build, because a
+plain-language page that drifts technical is worse than none.
+
 ## Work with us
 
 We build AI agents, internal tools and workflow automation for teams, and we research the layer those systems need.
